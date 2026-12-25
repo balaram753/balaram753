@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 110" role="presentation">
+  <defs><linearGradient id="g"><stop offset="0" stop-color="#0047ab"/><stop offset=".55" stop-color="#1b7fd6"/><stop offset="1" stop-color="#17b3a3"/></linearGradient></defs>
+  <g fill="url(#g)" transform="matrix(1 0 0 -1 0 110)">
+    <path opacity=".4" d="M0 0H1200V84C1000 40 850 108 600 78S200 34 0 88Z"><animate attributeName="d" dur="9s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines=".45 0 .55 1;.45 0 .55 1" values="M0 0H1200V84C1000 40 850 108 600 78S200 34 0 88Z;M0 0H1200V70C1000 104 850 40 600 60S200 104 0 62Z;M0 0H1200V84C1000 40 850 108 600 78S200 34 0 88Z"/></path>
+    <path d="M0 0H1200V62C1050 100 900 22 700 52S300 104 0 58Z"><animate attributeName="d" dur="12s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines=".45 0 .55 1;.45 0 .55 1" values="M0 0H1200V62C1050 100 900 22 700 52S300 104 0 58Z;M0 0H1200V50C1050 20 900 96 700 70S300 30 0 74Z;M0 0H1200V62C1050 100 900 22 700 52S300 104 0 58Z"/></path>
+  </g>
+</svg>
